@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliziosa</title>
+    <link rel="stylesheet" href="./lesson11.css">
+</head>
+<body>
+    
+    <!-- Навігація -->
+    <header class="navlist">
+        <h3 class="header">Deliziosa</h3>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#products">Our Products</a></li>
+                <li><a href="#app">Our App</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Головна секція -->
+        <section>
+            <h1 class="centre">Love and Passion</h1>
+            <p class="centre">Delicious, warm, mouth-watering, <em>pizzas</em> made with love and passion.</p>
+            <img src="https://gstatic.com" width="950px" height="750px" class="centre">
+            <button class="big button-85">Order Now</button>
+        </section>     
+
+        <!-- Секція з продуктами -->
+        <section>
+            <h2 class="centre">Our Product</h2>
+
+            <article>
+                <h3 class="centre">Margherita</h3>
+                <img src="https://gstatic.com" class="centre">
+                <p class="centre">Margherita pizza is the quintessential Neapolitan pizza, prized for its simplicity and the quality of its fresh ingredients. It features a thin, hand-stretched crust with a puffy edge (the cornicione) and is traditionally topped with vibrant red tomato sauce, fresh white mozzarella cheese, and green basil leaves.</p>
+                <button class="btn-open button-85" data-modal-open>Відкрити</button>
+            </article>
+        </section>
+
+        <!-- Варіант 4: Анімований спінер -->
+        <div class="spinner-container">
+            <div class="spinner"></div>
+        </div>
+    </main>
+
+    <!-- Модальне вікно -->
+    <div class="backdrop is-hidden" data-modal>
+        <div class="modal">
+            <button class="modal-close-btn" data-modal-close>&times;</button>
+            <h2>Оформлення замовлення</h2>
+            <p>Дякуємо, що обрали Deliziosa!</p>
+        </div>
+    </div>
+
+    <!-- Підключення JS скрипту -->
+    <script src="./modal.js"></script>
+</body>
+</html>
